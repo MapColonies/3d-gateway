@@ -5,6 +5,7 @@ const packageJsonData = readPackageJsonSync();
 export const SERVICE_NAME = packageJsonData.name ?? 'unknown_service';
 export const SERVICE_VERSION = packageJsonData.version ?? 'unknown_version';
 export const DEFAULT_SERVER_PORT = 80;
+export const LIVENESS_PATH = '/liveness';
 
 export const NODE_VERSION = process.versions.node;
 export const FILE_ENCODING = 'utf-8';
